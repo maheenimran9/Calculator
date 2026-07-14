@@ -1,0 +1,311 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    height:100%;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:2px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#d9d8f4;
+    overflow: auto;
+}
+
+.container{
+
+    width:100%;
+    max-width:320px;
+    
+    padding:16px;
+    background:#e9e8fc;
+    border-radius:35px;
+    box-shadow:
+    15px 15px 30px rgba(154,151,186,.35),
+    -15px -15px 30px rgba(255,255,255,.8);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:6px;
+    color:#555;
+}
+
+#display{
+
+    width:100%;
+    height:70px;
+
+    border:none;
+    outline:none;
+
+    border-radius:28px;
+
+    padding:0 20px;
+
+    line-height: 70px;
+
+    text-align:right;
+
+    font-size:2rem;
+
+    background:#ecebff;
+
+    color:#4a4a6a;
+
+    box-shadow:
+    inset 8px 8px 15px rgba(0,0,0,.08),
+    inset -8px -8px 15px rgba(255,255,255,.9);
+
+    margin-bottom: 15px;
+}
+
+.btnCon{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:8px;
+}
+
+button{
+
+    height: 48px;
+    border:none;
+    border-radius:22px;
+    font-size:1.3rem;
+    cursor:pointer;
+    background:#ecebff;
+    color:#4a4a6a;
+    transition:.2s;
+    box-shadow:
+    8px 8px 15px rgba(0,0,0,.08),
+    -8px -8px 15px rgba(255,255,255,.9);
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+}
+
+button:active{
+
+    transform:scale(.95);
+
+    box-shadow:
+    inset 5px 5px 10px rgba(0,0,0,.08),
+    inset -5px -5px 10px rgba(255,255,255,.9);
+}
+
+.operator{
+
+    background:#ecebff;
+}
+
+.clear{
+
+    background:#ffd5d5;
+    color:#d13b3b;
+}
+
+.delete{
+
+    background:#ffbcbc;
+    color:#d13b3b;
+}
+
+.equal{
+
+    background:#64609d;
+    color:white;
+
+    grid-row:span 2;
+
+    height:auto;
+
+}
+
+.zero{
+
+    grid-column:span 2;
+
+}
+
+@media (max-width:768px){
+
+    body{
+        padding:3px;
+    }
+
+    .container{
+        max-width:310px;
+        height: 430px;
+        padding:14px;
+    }
+
+    h1{
+        font-size:2.0rem;
+    }
+
+    #display{
+        height:75px;
+        font-size:1.8rem;
+    }
+
+    button{
+        height:47px;
+        font-size:1.2rem;
+    }
+
+    .btnCon{
+        gap:8px;
+    }
+}
+
+@media (max-width:480px){
+
+    body{
+        padding:15px;
+    }
+
+    .container{
+        max-width:100%;
+        border-radius:28px;
+        padding:15px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    #display{
+        height:65px;
+        font-size:1.5rem;
+        margin-bottom:15px;
+    }
+
+    .btnCon{
+        gap:8px;
+    }
+
+    button{
+        height:50px;
+        font-size:1.1rem;
+        border-radius:18px;
+    }
+
+}
+
+@media (max-width:360px){
+
+    h1{
+        font-size:1.9rem;
+    }
+
+    #display{
+        height:70px;
+        font-size:1.4rem;
+    }
+
+    button{
+        height:48px;
+        font-size:1rem;
+    }
+
+    .btnCon{
+        gap:8px;
+    }
+}
+
+/* 260px aur us se neeche */
+@media (max-width:260px){
+
+    .container{
+        padding:10px;
+        border-radius:18px;
+    }
+
+    h1{
+        font-size:1.2rem;
+    }
+
+    #display{
+        height:45px;
+        font-size:1rem;
+        margin-bottom:10px;
+    }
+
+    .btnCon{
+        gap:4px;
+    }
+
+    button{
+        height:34px;
+        font-size:0.8rem;
+        border-radius:10px;
+    }
+}
+
+@media (max-width:230px){
+
+    .container{
+        padding:8px;
+    }
+
+    h1{
+        font-size:1rem;
+    }
+
+    #display{
+        height:40px;
+        font-size:0.9rem;
+    }
+
+    .btnCon{
+        gap:3px;
+    }
+
+    button{
+        height:30px;
+        font-size:0.75rem;
+        border-radius:8px;
+    }
+}
+
+@media (max-width:200px){
+
+    .container{
+        padding:6px;
+    }
+
+    h1{
+        font-size:0.9rem;
+    }
+
+    #display{
+        height:36px;
+        font-size:0.8rem;
+    }
+
+    .btnCon{
+        gap:2px;
+    }
+
+    button{
+        height:26px;
+        font-size:0.7rem;
+        border-radius:6px;
+    }
+}
